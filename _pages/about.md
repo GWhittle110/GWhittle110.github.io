@@ -5,6 +5,7 @@ permalink: /
 social: true
 math: true
 selected_papers: true
+selected_preprints: false # set true (and tag bib entries with selected_preprint) to show a preprints section
 announcements:
   enabled: true
 profile:
@@ -35,8 +36,9 @@ Parametrisation (μP) to build new theory of how wide networks learn representat
 our understanding of deep learning through a Bayesian lens.
 
 Alongside my academic work, I have industry experience in quantitative finance, with quant research internships at
-Point72 and Gresham Quant — building systematic statistical-arbitrage signals and liquidity-aware portfolio
-optimisation — and I collaborate part-time with [Mind Foundry](https://www.mindfoundry.ai/) on Bayesian filtering for
+Jump Trading, Citadel, Point72 and Gresham Quant — spanning futures and crypto alpha research, fixed-income
+forecasting and calibration, systematic statistical arbitrage, and liquidity-aware portfolio optimisation — and I
+collaborate part-time with [Mind Foundry](https://www.mindfoundry.ai/) on Bayesian filtering for
 defence applications. My [CV](/cv/) gives a fuller account.
 
 Before my PhD, I completed the

@@ -2,7 +2,9 @@
   {% bibliography --query @*[selected=true] %}
 </div>
 
-<h2>Selected Preprints</h2>
-<div class="publications">
-  {% bibliography --query @*[selected_preprint=true] %}
-</div>
+{% if page.selected_preprints %}
+  <h2>Selected Preprints</h2>
+  <div class="publications">
+    {% bibliography --query @*[selected_preprint=true] %}
+  </div>
+{% endif %}

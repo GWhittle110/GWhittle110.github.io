@@ -85,7 +85,7 @@ collections:
     permalink: /news/:path/
 
 # Maximum number of news items shown on the about page
-news_limit: 5
+news_limit: 10
 
 # Plug-ins
 plugins:

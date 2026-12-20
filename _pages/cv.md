@@ -33,21 +33,25 @@ _styles: >
 
 ## Quantitative Research Experience
 
-**Incoming Quantitative Research Intern** — Jump Trading
+**Quantitative Research Intern** — Jump Trading
 <br><span class="cv-entry-date">September – December 2026</span>
+- Rotations in futures HFT alpha research and crypto MFT alpha research and monetisation.
+- Deep learning for technical signals and multi-horizon portfolio optimisation.
 
-**Incoming Quantitative Research Intern, Fixed Income & Macro** — Citadel
+**Quantitative Research Intern, Fixed Income & Macro** — Citadel
 <br><span class="cv-entry-date">June – September 2026</span>
+- Fully redesigned and productionised alpha research and monetisation tooling for front-curve IR futures and options by researching several novel algorithms, achieving a 70% reduction in forecasting error and becoming the primary tool used by several PMs.
+- Researched a novel non-convex optimisation algorithm for calibrating tree measures to observed market prices, achieving a 10<sup>7</sup>× speedup over the previous algorithm, higher solution quality, and reducing complexity scaling in tree depth from exponential to linear.
 
-**Quantitative Research Intern** — Point72
+**Quantitative Research Intern, L/S Equities** — Point72
 <br><span class="cv-entry-date">June – October 2025</span>
 - Conducted systematic alpha research on hedge-fund positioning flows and regime identification across the US and European long/short equities universe, on a 15-week internship within a systematic equities pod.
-- Built high-Sharpe statistical-arbitrage signals explicitly constructed to be uncorrelated with — and additive during drawdowns of — existing book signals, improving portfolio risk-adjusted returns.
+- Built high-Sharpe statistical-arbitrage signals explicitly constructed to be uncorrelated with — and performant during drawdowns of — existing book signals, improving portfolio risk-adjusted returns.
 
 **Quantitative Research Intern** — Gresham Investment Management (Gresham Quant)
 <br><span class="cv-entry-date">June – September 2023</span>
 - Redesigned the portfolio-optimisation engine to enable liquidity-aware daily rebalancing, improving risk-adjusted returns while also reducing trading costs in capacity-constrained markets and per-step backtest runtime by ~80%.
-- Conducted alpha research on systematic futures-roll execution, incorporating discretionary trader insight and projected to result in at-risk-target gains of ~$12M/year.
+- Conducted alpha research on systematic futures-roll execution, incorporating discretionary trader insight and achieving a projected 5% increase to total book Sharpe.
 
 **Quantitative Portfolio Manager → Head of Research** — Oxford Alpha Fund
 <br><span class="cv-entry-date">January 2024 – December 2025</span>
@@ -59,7 +63,7 @@ _styles: >
 **Retainer-Fee Lecturer in Engineering Science** — Somerville College, University of Oxford
 <br><span class="cv-entry-date">October 2024 – present</span>
 - Competitively appointed teaching post — a junior academic faculty position — delivering undergraduate tutorials in probability & statistics, stochastic processes, control theory, communications theory, and electronics.
-- Also run inter-college classes on control theory, communications theory, and computer engineering.
+- Also ran inter-college classes on control theory, communications theory, and computer engineering.
 
 **Machine Learning Scientist (Defence)** — Mind Foundry
 <br><span class="cv-entry-date">August 2024 – present</span>
@@ -79,6 +83,7 @@ _styles: >
 
 ## Honours & Awards
 
+- **2× Spotlight Award and Gold Reviewer Award**, ICML 2026 — top 2.2% of papers, top 25% of reviewers (2026).
 - **EPSRC Scholarship**, Department of Engineering Science, University of Oxford — full DPhil funding (2024).
 - **Edgell Sheppee Prize**, Department of Engineering Science, University of Oxford — general performance (2024).
 - **Principal's & Mary Somerville Prizes**, Somerville College — performance in Part C examinations (2024).
